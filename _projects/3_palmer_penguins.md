@@ -1,6 +1,7 @@
 ---
 name: "Three Penguins, Three Islands"
 tools: [Python, Altair, vega-lite]
+image: assets/pngs/fp3_penguins.png
 description: An interactive look at the penguins of Palmer Station, Antarctica, and how their neighborhood is changing. By Gordon Xu and Yunhua Lu.
 custom_js:
   - vega.min
